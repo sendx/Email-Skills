@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Email marketing skills for AI agents. Deliverability, compliance, copywriting, automation, analytics, and growth.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "pluginRoot": "./skills"
   },
   "plugins": [
@@ -53,8 +53,8 @@
     {
       "name": "email-copywriting",
       "source": "./email-copywriting",
-      "description": "Write subject lines, preview text, and body copy that gets opened, read, and clicked.",
-      "version": "1.0.0",
+      "description": "Write subject lines, preview text, and body copy that gets opened, read, and clicked. Backed by patterns from 1,200+ campaigns.",
+      "version": "1.1.0",
       "category": "content",
       "tags": ["email", "copywriting", "subject-lines", "content"]
     },
