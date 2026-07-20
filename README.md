@@ -16,7 +16,7 @@ No coding. No setup beyond copy-paste (or a one-liner install). Just better answ
 
 ## How skills work together
 
-Every skill is standalone, but they cross-reference each other. The `deliverability-guide` skill might point you to `email-deliverability-expert-skill` for deeper diagnosis. The `campaign-strategy` skill references `smart-segmentation` when your targeting needs work.
+Every skill is standalone, but they cross-reference each other. The `email-analytics` skill might point you to `email-deliverability-expert-skill` when your metrics suggest a deliverability problem. The `campaign-strategy` skill references `smart-segmentation` when your targeting needs work.
 
 ```
                          ┌─────────────────────────────────────┐
@@ -29,20 +29,20 @@ Every skill is standalone, but they cross-reference each other. The `deliverabil
    │ Strategy │   │ Content  │       │  Mail    │       │  Growth  │   │  Ops &   │
    │          │   │  & Copy  │       │  Infra   │       │          │   │  Intel   │
    ├──────────┤   ├──────────┤       ├──────────┤       ├──────────┤   ├──────────┤
-   │campaign- │   │email-    │       │deliver-  │       │list-     │   │email-    │
-   │strategy  │   │copywritng│       │ability-* │       │growth-   │   │analytics │
-   │ab-testing│   │industry- │       │complianc-│       │engine    │   │ESP-hard- │
-   │smart-    │   │playbooks │       │navigator │       │workflow- │   │bounce-   │
-   │segment   │   │          │       │ESP-*     │       │automtion │   │unlock    │
-   │workflow- │   │          │       │deliv-    │       │api-camp- │   │ESP-mali- │
-   │automtion │   │          │       │audit     │       │builder   │   │cious     │
+   │campaign- │   │email-    │       │email-    │       │list-     │   │email-    │
+   │strategy  │   │copywritng│       │deliv-    │       │growth-   │   │analytics │
+   │ab-testing│   │industry- │       │expert    │       │engine    │   │ESP-hard- │
+   │smart-    │   │playbooks │       │complianc-│       │workflow- │   │bounce-   │
+   │segment   │   │          │       │navigator │       │automtion │   │unlock    │
+   │workflow- │   │          │       │ESP-*     │       │api-camp- │   │ESP-mali- │
+   │automtion │   │          │       │          │       │builder   │   │cious     │
    └────┬─────┘   └────┬─────┘       └────┬─────┘       └────┬─────┘   └────┬─────┘
         │              │                   │                  │              │
         └──────────────┴─────────┬─────────┴──────────────────┴──────────────┘
                                  │
                   Skills cross-reference each other:
                   campaign-strategy ↔ smart-segmentation
-                  deliverability-guide ↔ email-deliverability-expert-skill
+                  email-analytics ↔ email-deliverability-expert-skill
                   email-copywriting ↔ ab-testing ↔ email-analytics
                   workflow-automation ↔ smart-segmentation ↔ list-growth-engine
 ```
@@ -55,14 +55,12 @@ Every skill is standalone, but they cross-reference each other. The `deliverabil
 | [api-campaign-builder](skills/api-campaign-builder) | Create, schedule, and manage HTML email campaigns through the SendX REST API. |
 | [campaign-strategy](skills/campaign-strategy) | Pick the right SendX campaign type for any email marketing situation. |
 | [compliance-navigator](skills/compliance-navigator) | Navigate email privacy laws and stay compliant worldwide. |
-| [deliverability-guide](skills/deliverability-guide) | Master email authentication, reputation, and list hygiene to keep emails in the inbox. |
 | [email-analytics](skills/email-analytics) | Understand what your email metrics mean and know what action to take based on the numbers. |
 | [email-copywriting](skills/email-copywriting) | Write subject lines, preview text, and body copy that gets opened, read, and clicked. |
-| [email-deliverability-expert-skill](skills/email-deliverability-expert-skill) | Diagnose and fix email deliverability problems using SendX's proven methodology. |
+| [email-deliverability-expert-skill](skills/email-deliverability-expert-skill) | Audit, diagnose, and fix email deliverability problems using SendX's proven methodology. |
 | [ESP-hardbounce-unlock](skills/ESP-hardbounce-unlock) | Hard bounce unlock request evaluation for ESP accounts. |
 | [ESP-malicious-behavior-SKILL](skills/ESP-malicious-behavior-SKILL) | Identify and investigate malicious sending behavior on your ESP. |
 | [industry-playbooks](skills/industry-playbooks) | Implement proven email strategies tailored to your industry using SendX features built for your business type. |
-| [deliverability-audit](skills/deliverability-audit) | Full audit of an email program's deliverability setup. Finds problems, explains fixes in plain English. |
 | [list-growth-engine](skills/list-growth-engine) | Grow your email list using popups, forms, and landing pages with trigger strategies and lead magnets. |
 | [smart-segmentation](skills/smart-segmentation) | Organize your list with segments and tags so the right people get the right email at the right time. |
 | [workflow-automation](skills/workflow-automation) | Build multi-step email sequences that respond to customer actions automatically. |
@@ -70,7 +68,7 @@ Every skill is standalone, but they cross-reference each other. The `deliverabil
 ## Skill categories
 
 ### Deliverability & Infrastructure
-`deliverability-guide` · `email-deliverability-expert-skill` · `deliverability-audit` · `compliance-navigator`
+`email-deliverability-expert-skill` · `compliance-navigator`
 
 ### Campaign Strategy & Execution
 `campaign-strategy` · `ab-testing` · `smart-segmentation` · `workflow-automation`
@@ -96,7 +94,7 @@ Every skill is standalone, but they cross-reference each other. The `deliverabil
 npx skills add sendx/email-skills
 
 # Install specific skills
-npx skills add sendx/email-skills --skill deliverability-guide email-copywriting
+npx skills add sendx/email-skills --skill email-deliverability-expert-skill email-copywriting
 
 # List available skills
 npx skills add sendx/email-skills --list
@@ -114,7 +112,7 @@ npx skills add sendx/email-skills --list
 This is the easiest path if you're not a developer.
 
 1. Open [claude.ai](https://claude.ai) and create a new Project
-2. Go to the skill you want (e.g., `skills/deliverability-guide/`)
+2. Go to the skill you want (e.g., `skills/email-deliverability-expert-skill/`)
 3. Copy the contents of `SKILL.md`
 4. Paste into your Project's custom instructions
 5. Start chatting. Claude now has that expertise.
@@ -155,22 +153,22 @@ Once installed, just ask your agent to help with email tasks:
 
 ```
 "Why are my emails going to spam?"
-→ Uses deliverability-guide + email-deliverability-expert-skill
+→ Uses email-deliverability-expert-skill
 
 "Write a welcome email sequence for new subscribers"
 → Uses workflow-automation + email-copywriting
 
 "I need to warm up a new IP address"
-→ Uses deliverability-audit + deliverability-guide
+→ Uses email-deliverability-expert-skill
 
 "What should my abandoned cart email say?"
 → Uses industry-playbooks + email-copywriting + campaign-strategy
 
 "Our open rates dropped 40% this month"
-→ Uses email-analytics + deliverability-guide
+→ Uses email-analytics + email-deliverability-expert-skill
 ```
 
-**Pro tip:** Start with the `deliverability-audit` skill. It'll tell you where your biggest problems are and which other skills to use next.
+**Pro tip:** Start by asking for a deliverability audit. The `email-deliverability-expert-skill` has an audit mode that finds your biggest problems and tells you which other skills to use next.
 
 ## Who built this?
 

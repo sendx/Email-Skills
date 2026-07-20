@@ -23,7 +23,7 @@ Followed by the skill instructions in markdown.
 
 ## How skills work
 
-Each skill gives the agent specialized knowledge for one email marketing task. Skills reference each other by name (e.g., "see the `deliverability-guide` skill for more on authentication").
+Each skill gives the agent specialized knowledge for one email marketing task. Skills reference each other by name (e.g., "see the `smart-segmentation` skill when targeting needs work").
 
 The `email-deliverability-expert-skill` includes a `references/` folder with supplementary docs: provider-specific tactics, shared pool management, and a warmup playbook.
 
@@ -41,14 +41,12 @@ The `email-deliverability-expert-skill` includes a `references/` folder with sup
 - `api-campaign-builder` — SendX API campaign management
 - `campaign-strategy` — Campaign type selection
 - `compliance-navigator` — Email privacy law compliance
-- `deliverability-guide` — Authentication, reputation, inbox placement
 - `email-analytics` — Metric interpretation and actions
 - `email-copywriting` — Subject lines, preview text, body copy
-- `email-deliverability-expert-skill` — Advanced deliverability diagnosis (has references/)
+- `email-deliverability-expert-skill` — Deliverability audit, diagnosis, and fixes (has references/)
 - `esp-hardbounce-unlock` — Hard bounce unlock evaluation
 - `esp-malicious-behavior` — Malicious sender investigation
 - `industry-playbooks` — Vertical-specific email strategies
-- `deliverability-audit` — Full deliverability audit
 - `list-growth-engine` — List building with popups, forms, lead magnets
 - `smart-segmentation` — List segmentation and targeting
 - `workflow-automation` — Automated email sequences

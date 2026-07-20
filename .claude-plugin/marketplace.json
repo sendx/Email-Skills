@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Email marketing skills for AI agents. Deliverability, compliance, copywriting, automation, analytics, and growth.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "pluginRoot": "./skills"
   },
   "plugins": [
@@ -43,22 +43,6 @@
       "tags": ["email", "compliance", "gdpr", "can-spam", "privacy"]
     },
     {
-      "name": "deliverability-audit",
-      "source": "./deliverability-audit",
-      "description": "Full audit of an email program's deliverability setup. Finds problems, explains fixes in plain English.",
-      "version": "1.0.0",
-      "category": "deliverability",
-      "tags": ["email", "deliverability", "audit", "infrastructure"]
-    },
-    {
-      "name": "deliverability-guide",
-      "source": "./deliverability-guide",
-      "description": "Master email authentication, reputation, and list hygiene to keep emails in the inbox.",
-      "version": "1.0.0",
-      "category": "deliverability",
-      "tags": ["email", "deliverability", "authentication", "reputation"]
-    },
-    {
       "name": "email-analytics",
       "source": "./email-analytics",
       "description": "Understand what your email metrics mean and know what action to take based on the numbers.",
@@ -77,10 +61,10 @@
     {
       "name": "email-deliverability-expert",
       "source": "./email-deliverability-expert-skill",
-      "description": "Diagnose and fix email deliverability problems using a proven, systematic methodology.",
-      "version": "1.0.0",
+      "description": "Audit, diagnose, and fix email deliverability problems using a proven, systematic methodology.",
+      "version": "1.1.0",
       "category": "deliverability",
-      "tags": ["email", "deliverability", "diagnosis", "advanced"]
+      "tags": ["email", "deliverability", "audit", "diagnosis", "advanced"]
     },
     {
       "name": "hardbounce-unlock",

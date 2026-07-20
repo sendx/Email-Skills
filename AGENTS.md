@@ -20,14 +20,12 @@ Skills reference each other. Follow cross-references when the user's question sp
 - `api-campaign-builder` — SendX API campaign management
 - `campaign-strategy` — Campaign type selection and planning
 - `compliance-navigator` — Email privacy law compliance (CAN-SPAM, GDPR, CASL, etc.)
-- `deliverability-guide` — Authentication, reputation, and inbox placement
 - `email-analytics` — Metric interpretation and action planning
 - `email-copywriting` — Subject lines, preview text, and body copy
-- `email-deliverability-expert-skill` — Advanced deliverability diagnosis
+- `email-deliverability-expert-skill` — Deliverability audit, diagnosis, and fixes
 - `esp-hardbounce-unlock` — Hard bounce unlock evaluation
 - `esp-malicious-behavior` — Malicious sender investigation
 - `industry-playbooks` — Vertical-specific email strategies
-- `deliverability-audit` — Full deliverability program audit
 - `list-growth-engine` — List building with popups, forms, and lead magnets
 - `smart-segmentation` — List segmentation and targeting
 - `workflow-automation` — Automated email sequences

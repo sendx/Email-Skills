@@ -1,5 +1,12 @@
 # Versions
 
+## v1.1.0 — Deliverability Skill Consolidation
+
+- Merged `deliverability-audit` and `deliverability-guide` into `email-deliverability-expert-skill`, which now has two modes: audit (proactive setup review with severity-ranked findings) and diagnose & fix (the SendPost Way)
+- Removed the standalone `deliverability-audit` and `deliverability-guide` skills
+- Updated README, CLAUDE.md, AGENTS.md, and marketplace.json to match
+- Skill count is now 13
+
 ## v1.0.1 — Marketplace & Layout Fix
 
 - Added `.claude-plugin/marketplace.json` for `/plugin marketplace add` support
