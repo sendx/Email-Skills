@@ -20,8 +20,8 @@ for skill_file in skills/*/SKILL.md skills/*/*/SKILL.md; do
     continue
   fi
 
-  # Check for closing ---
-  closing=$(sed -n '2,${/^---$/=}' "$skill_file" | head -1)
+  # Check for closing --- (awk instead of sed: works with both BSD and GNU tools)
+  closing=$(awk 'NR > 1 && /^---$/ { print NR; exit }' "$skill_file")
   if [ -z "$closing" ]; then
     echo "  ❌  $skill_file — frontmatter never closed (missing second ---)"
     ERRORS=$((ERRORS + 1))

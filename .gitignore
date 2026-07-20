@@ -1,0 +1,6 @@
+# macOS junk
+.DS_Store
+
+# Local backup files
+*.bak
+*.bak.*
